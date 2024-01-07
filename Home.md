@@ -2,6 +2,7 @@ Welcome to the Velocity XL wiki!
 
 # Project Sections:
 * [Workshop Build](wiki/Workshop-Build)
+* Engine Development
 * Airframe Construction
 * Avionics
 * Flight Testing
