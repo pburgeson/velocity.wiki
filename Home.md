@@ -1,7 +1,7 @@
 Welcome to the Velocity XL wiki!
 
 # Project Sections:
-* [Workshop Build](wiki/"Workshop Build")
+* [Workshop Build](https://github.com/pburgeson/velocityxl/wiki/Workshop-Build)
 * Airframe Construction
 * Avionics
 * Flight Testing
