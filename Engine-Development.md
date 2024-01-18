@@ -1,6 +1,7 @@
 # Requirements
 * Greater than 250 hp
 * Automotive diesel engine
+* Turbocharged
 * Liquid cooled
 * Available in the US
 * Less than $15,000 before modifications
