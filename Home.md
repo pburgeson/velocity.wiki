@@ -2,10 +2,10 @@ Welcome to the Velocity XL wiki!
 
 # Project Sections:
 * [Workshop Build](wiki/Workshop-Build)
-* Engine Development
-* Airframe Construction
-* Avionics
-* Flight Testing
+* [Engine Development](wiki/Engine-Development)
+* [Airframe Construction](wiki/Airframe-Construction)
+* [Avionics](wiki/Avionics)
+* [Flight Testing](wiki/Flight-Testing)
 
 # Background
 Velocity is a canard style experimental aircraft available as a kit from [Velocity Aircraft](https://www.velocityaircraft.com/) in Sebastian, FL.  I chose a Velocity XL as my aircraft for several reasons:
