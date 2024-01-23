@@ -7,3 +7,4 @@
 * Expandable into dual controls
 * Glass cockpit
 * Fixed gear
+* Heated seats
