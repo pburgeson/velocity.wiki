@@ -10,5 +10,5 @@
 
 # Candidate Engines
 * VW - 3.0 V6 24v BiTDI CR 230 kW [Wikipedia Entry](https://en.wikipedia.org/wiki/List_of_Volkswagen_Group_diesel_engines#3.0_V6_24v_BiTDI_CR_230_kW)
-* Mercedes - OM642 [Wikipedia Entry](https://en.wikipedia.org/wiki/Mercedes-Benz_OM642_engine)
+* Mercedes - OM656 [Wikipedia Entry](https://en.wikipedia.org/wiki/Mercedes-Benz_OM656_engine)
 * BMW - B57 - [Wikipedia Entry](https://en.wikipedia.org/wiki/BMW_B57)
