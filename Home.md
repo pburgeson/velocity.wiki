@@ -1,10 +1,11 @@
 Welcome to the Velocity XL wiki!  Location for all design, build, and test logs.
 
 # Project Sections:
-* [Workshop Build](wiki/Workshop-Build)
-* [Engine Development](wiki/Engine-Development)
-* [Electronics Development](wiki/Electronics-Development)
-* [Airframe Construction](wiki/Airframe-Construction)
+* [Workshop Build](wiki/Workshop)
+* [Engine Development](wiki/Engine)
+* [Electronics Development](wiki/Electronics)
+* [Airframe Construction](wiki/Airframe)
 * [Avionics](wiki/Avionics)
+* [Interior](wiki/Interior)
 * [Flight Testing](wiki/Flight-Testing)
 
